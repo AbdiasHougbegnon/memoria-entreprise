@@ -72,16 +72,6 @@ public class GestionnaireExceptionsApi {
     public void gererIdentifiantsInvalides() {
     }
 
-    @ExceptionHandler(com.memoria.ecole.resumecours.ResumeCoursNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererResumeCoursIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.resumecours.AucuneTranscriptionDisponibleException.class)
-    @ResponseStatus(HttpStatus.CONFLICT)
-    public void gererAucuneTranscriptionDisponibleResumeCours() {
-    }
-
     @ExceptionHandler(com.memoria.core.couloir.CouloirNotFoundException.class)
     @ResponseStatus(HttpStatus.NOT_FOUND)
     public void gererCouloirIntrouvable() {
@@ -127,123 +117,8 @@ public class GestionnaireExceptionsApi {
     public void gererAudioEnrollementInsuffisant() {
     }
 
-    @ExceptionHandler(com.memoria.ecole.matiere.MatiereNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererMatiereIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.notion.NotionNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererNotionIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.seance.SeanceNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererSeanceIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.tuteurvocal.SeanceTutoratNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererSeanceTutoratIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.tuteurvocal.TourDialogueTutoratNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererTourDialogueTutoratIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.tuteurvocal.AccesTutoratRefuseException.class)
-    @ResponseStatus(HttpStatus.FORBIDDEN)
-    public void gererAccesTutoratRefuse() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.tuteurvocal.SeanceTutoratNonActiveException.class)
-    @ResponseStatus(HttpStatus.CONFLICT)
-    public void gererSeanceTutoratNonActive() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.tuteurvocal.TraitementTourTutoratException.class)
-    @ResponseStatus(HttpStatus.BAD_GATEWAY)
-    public void gererTraitementTourTutoratEnEchec() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.qcm.QcmNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererQcmIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.qcm.AucunResumeCoursDisponibleException.class)
-    @ResponseStatus(HttpStatus.CONFLICT)
-    public void gererAucunResumeCoursDisponiblePourQcm() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.qcm.QcmMatiereNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererQcmMatiereIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.qcm.AucunContenuMatiereDisponibleException.class)
-    @ResponseStatus(HttpStatus.CONFLICT)
-    public void gererAucunContenuMatiereDisponiblePourQcm() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.exercice.ExerciceMatiereNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererExerciceMatiereIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.exercice.AucunContenuDisponiblePourExerciceException.class)
-    @ResponseStatus(HttpStatus.CONFLICT)
-    public void gererAucunContenuDisponiblePourExercice() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.exercice.TravailPapierMatiereNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererTravailPapierMatiereIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.exercice.AccesTravailPapierRefuseException.class)
-    @ResponseStatus(HttpStatus.FORBIDDEN)
-    public void gererAccesTravailPapierRefuse() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.exercice.ExercicePapierNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererExercicePapierIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.exercice.TexteExtraitIndisponibleException.class)
-    @ResponseStatus(HttpStatus.CONFLICT)
-    public void gererTexteExtraitIndisponible() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.session.MatiereIncompatibleAvecSessionException.class)
-    @ResponseStatus(HttpStatus.CONFLICT)
-    public void gererMatiereIncompatibleAvecSession() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.session.PasCreateurDeLaSessionException.class)
-    @ResponseStatus(HttpStatus.FORBIDDEN)
-    public void gererPasCreateurDeLaSession() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.couloir.ClasseIntrouvableException.class)
-    @ResponseStatus(HttpStatus.CONFLICT)
-    public void gererClasseIntrouvable() {
-    }
-
     @ExceptionHandler(com.memoria.core.session.AccesSessionRefuseException.class)
     @ResponseStatus(HttpStatus.FORBIDDEN)
     public void gererAccesSessionRefuse() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.document.DocumentMatiereNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererDocumentMatiereIntrouvable() {
-    }
-
-    @ExceptionHandler(com.memoria.ecole.notion.NotionCandidateNotFoundException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
-    public void gererNotionCandidateIntrouvable() {
     }
 }
