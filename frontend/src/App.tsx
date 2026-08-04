@@ -12,15 +12,6 @@ import { CouloirDetailPage } from './pages/CouloirDetailPage'
 import { RejoindreCouloirPage } from './pages/RejoindreCouloirPage'
 import { ParametresCompteePage } from './pages/ParametresCompteePage'
 import { TableauDeBordPage } from './pages/TableauDeBordPage'
-import { MatieresPage } from './pages/MatieresPage'
-import { ImporterMatieresPage } from './pages/ImporterMatieresPage'
-import { MatiereApercuPage } from './pages/MatiereApercuPage'
-import { MatiereDocumentsPage } from './pages/MatiereDocumentsPage'
-import { MatiereRevisionPage } from './pages/MatiereRevisionPage'
-import { RevisionMatieresPage } from './pages/RevisionMatieresPage'
-import { TutoratMatieresPage } from './pages/TutoratMatieresPage'
-import { SeanceDetailPage } from './pages/SeanceDetailPage'
-import { TuteurVocalPage } from './pages/TuteurVocalPage'
 import { AdminPage } from './pages/AdminPage'
 import { RouteProtegee } from './components/RouteProtegee'
 
@@ -45,15 +36,6 @@ function App() {
           <Route path="/parametres" element={<RouteProtegee><ParametresCompteePage /></RouteProtegee>} />
           <Route path="/admin" element={<RouteProtegee adminRequis><AdminPage /></RouteProtegee>} />
           <Route path="/tableau-de-bord" element={<RouteProtegee module="ENTREPRISE"><TableauDeBordPage /></RouteProtegee>} />
-          <Route path="/couloirs/:id/matieres" element={<RouteProtegee module="ECOLE"><MatieresPage /></RouteProtegee>} />
-          <Route path="/import-matieres" element={<RouteProtegee module="ECOLE"><ImporterMatieresPage /></RouteProtegee>} />
-          <Route path="/matieres/:id" element={<RouteProtegee module="ECOLE"><MatiereApercuPage /></RouteProtegee>} />
-          <Route path="/matieres/:id/documents" element={<RouteProtegee module="ECOLE"><MatiereDocumentsPage /></RouteProtegee>} />
-          <Route path="/matieres/:id/revision" element={<RouteProtegee module="ECOLE"><MatiereRevisionPage /></RouteProtegee>} />
-          <Route path="/revision" element={<RouteProtegee module="ECOLE"><RevisionMatieresPage /></RouteProtegee>} />
-          <Route path="/tutorat" element={<RouteProtegee module="ECOLE"><TutoratMatieresPage /></RouteProtegee>} />
-          <Route path="/seances/:id" element={<RouteProtegee module="ECOLE"><SeanceDetailPage /></RouteProtegee>} />
-          <Route path="/tutorat/:seanceTutoratId" element={<RouteProtegee module="ECOLE"><TuteurVocalPage /></RouteProtegee>} />
         </Routes>
       </div>
     </BrowserRouter>
