@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom'
+import { Navigate, useNavigate, useSearchParams } from 'react-router-dom'
 import { connecter, ErreurApi, inscrire, inscrireEcole, obtenirOptionsInscriptionEcole } from '../api'
 import { enregistrerSession } from '../auth'
 import { IDENTITES_MODULE } from '../moduleIdentite'
@@ -125,9 +125,6 @@ function FormulaireConnexion({ module }: { module: ModuleMemoria }) {
 
       <div className="flex flex-1 items-center justify-center p-10">
         <div className="w-full max-w-sm">
-          <Link to="/choix-module" className="mb-6 inline-block text-sm" style={{ color: 'var(--color-ink-muted)' }}>
-            &larr; Choisir un autre espace
-          </Link>
           <h1 className="mb-1 text-2xl font-bold tracking-tight">
             {mode === 'connexion' ? 'Connexion' : 'Creer un compte'}
           </h1>
